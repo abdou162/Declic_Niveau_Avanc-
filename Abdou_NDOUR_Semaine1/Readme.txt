@@ -1,0 +1,2 @@
+-Le fichier streaming_app correspond à la structure MVC
+-Le fichier main.dart correspnd à la structure bruite de l'app 
